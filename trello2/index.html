@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de Tareas</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Trello De Temu</h1>
+
+   
+    <div class="formulario">
+
+        <input 
+            type="text"
+            id="inputTarea"
+            placeholder="Asignar Tarea">
+
+        <select id="estado">
+            <option value="pendiente">Pendiente</option>
+            <option value="proceso">En proceso</option>
+            <option value="finalizado">Finalizado</option>
+        </select>
+
+        <button id="btnAgregar">Agregar</button>
+
+    </div>
+
+
+   
+    <div class="tablero">
+
+        <div class="columna">
+            <h2>Pendiente</h2>
+            <div id="pendiente" class="lista"></div>
+        </div>
+
+        <div class="columna">
+            <h2>En proceso</h2>
+            <div id="proceso" class="lista"></div>
+        </div>
+
+        <div class="columna">
+            <h2>Finalizado</h2>
+            <div id="finalizado" class="lista"></div>
+        </div>
+
+    </div>
+
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

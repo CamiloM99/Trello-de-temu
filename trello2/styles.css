@@ -1,0 +1,105 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:#582a2a;
+    color:white;
+    font-family: Arial, sans-serif;
+}
+
+
+.contenedor{
+    padding:20px;
+}
+
+
+h1{
+    margin-top:0;
+    text-align:center;
+}
+
+
+.formulario{
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    margin-bottom:20px;
+}
+
+input{
+    width:240px;
+    padding:6px;
+    border:none;
+    border-radius:5px;
+}
+
+select{
+    padding:6px;
+    border-radius:5px;
+    border:none;
+}
+
+button{
+    padding:6px 12px;
+    border:none;
+    background:#bdcf19;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#92a106;
+}
+
+
+.tablero{
+    display:flex;
+    gap:15px;
+}
+
+
+.columna{
+    flex:1;
+    background:#574141;
+    padding:10px;
+    border-radius:10px;
+    min-height:300px;
+}
+
+h2{
+    text-align:center;
+    border-bottom:1px solid #555;
+    padding-bottom:5px;
+}
+
+
+.lista{
+    margin-top:10px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+
+.tarea{
+    padding:8px;
+    border-radius:6px;
+    color:#111;
+    font-weight:bold;
+}
+
+
+.pendiente{
+    background:#aa5d4a;
+}
+
+.proceso{
+    background:#689dc9;
+}
+
+.finalizado{
+    background:#62b875;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de tareas</title>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h2>Trello de Temu</h2>
+
+    <div class="formulario">
+        <input id="texto" type="text" placeholder="Registrar tarea">
+
+        <select id="estado">
+            <option value="pendiente">Pendiente</option>
+            <option value="proceso">En proceso</option>
+            <option value="finalizado">Finalizado</option>
+        </select>
+    </div>
+
+    <button id="btn">Agregar</button>
+
+    <!-- Donde se crean las tareas -->
+    <div class="lista" id="lista"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

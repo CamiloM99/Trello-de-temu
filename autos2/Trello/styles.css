@@ -1,0 +1,93 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:#582a2a;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Contenedor principal */
+.contenedor{
+    width:450px;
+    background:#2b2b2b;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(255, 255, 255, 0.5);
+    color:white;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* Formulario */
+.formulario{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:8px;
+    border-radius:8px;
+    border:none;
+}
+
+select{
+    padding:8px;
+    border-radius:8px;
+    border:none;
+}
+
+/* Botón */
+button{
+    width:100%;
+    margin:10px 0 15px;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+    font-weight: bold;
+    background:hsl(69, 54%, 55%);
+    color:rgb(32, 32, 32);
+    cursor:pointer;
+}
+
+button:hover{
+    background:#92a106;
+}
+
+/* Lista */
+.lista{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap:10px;
+}
+
+/* Tarjetas */
+.tarea{
+    padding:10px;
+    border-radius:8px;
+    color:#1b1b1b;
+    font-weight:bold;
+}
+
+/* Colores por estado */
+.pendiente{
+    background:#ffcc80;
+}
+
+.proceso{
+    background:#64b5f6;
+}
+
+.finalizado{
+    background:#81c784;
+}
